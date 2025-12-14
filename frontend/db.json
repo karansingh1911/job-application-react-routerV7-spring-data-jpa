@@ -1,0 +1,39 @@
+{
+  "hotels": [
+    {
+      "id": 1,
+      "name": "Ocean View Resort",
+      "location": "Goa",
+      "price": 3500,
+      "image": "https://picsum.photos/id/1018/600/400"
+    },
+    {
+      "id": 2,
+      "name": "Mountain Retreat Hotel",
+      "location": "Manali",
+      "price": 4200,
+      "image": "https://picsum.photos/id/1015/600/400"
+    },
+    {
+      "id": 3,
+      "name": "City Luxury Inn",
+      "location": "Mumbai",
+      "price": 5500,
+      "image": "https://picsum.photos/id/1027/600/400"
+    },
+    {
+      "id": 4,
+      "name": "Royal Heritage Palace",
+      "location": "Jaipur",
+      "price": 6200,
+      "image": "https://picsum.photos/id/1035/600/400"
+    },
+    {
+      "id": 5,
+      "name": "Green Valley Resort",
+      "location": "Munnar",
+      "price": 3800,
+      "image": "https://picsum.photos/id/1043/600/400"
+    }
+  ]
+}
